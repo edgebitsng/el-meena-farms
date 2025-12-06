@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* DO NOT put @tailwind lines here anymore */
+
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #ccc; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #999; }
+
+/* Animation Classes */
+.alfalfa-container {
+  position: absolute; bottom: -20px; left: 0; 
+  width: 100%; height: 250px; overflow: hidden; 
+  z-index: 1; pointer-events: none;
+}
+.plant {
+  position: absolute; bottom: 0; display: flex; 
+  flex-direction: column; align-items: center; 
+  transform-origin: bottom center; opacity: 0.9;
+}
+.stem {
+  width: 4px; background: linear-gradient(to top, #1B5E20, #66BB6A); 
+  border-radius: 4px;
+}
+.leaf {
+  position: absolute; background-color: #43A047; 
+  border-radius: 0 50% 0 50%; opacity: 0.9;
+}
+.flower {
+  position: absolute; top: -10px; width: 12px; height: 15px; 
+  background-color: #7B1FA2; border-radius: 50%;
+}
+@keyframes sway {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(5deg); }
+  50% { transform: rotate(0deg); }
+  75% { transform: rotate(-3deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* Utilities */
+.hide { display: none; }
+.show { display: block; }
+.fade-in { animation: fadeIn 0.3s ease-out; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); } 
+  to { opacity: 1; transform: translateY(0); }
+}

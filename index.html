@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>El-Meena Smart Agro</title>
+    
+    <!-- 1. LOAD TAILWIND FROM CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- 2. CONFIGURE CUSTOM COLORS DIRECTLY HERE -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              agroGreen: '#2E7D32',
+              agroDark: '#1B5E20',
+              agroLight: '#4CAF50',
+              agroAccent: '#81C784',
+            },
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
